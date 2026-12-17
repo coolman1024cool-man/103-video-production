@@ -1,0 +1,57 @@
+# === 敏感資訊與環境變數 (Public Repo 務必排除) ===
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+token*.json
+
+# === 大型影音與剪輯專案檔案 (避免佔用 Git 與外流) ===
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.aac
+*.flac
+*.m4a
+*.ogg
+*.psd
+*.ai
+*.prproj
+*.aep
+*.drp
+*.fcpxml
+media/
+raw_footage/
+exports/
+renders/
+
+# === Python 環境與暫存 ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# === Node.js ===
+node_modules/
+npm-debug.log*
+
+# === 系統與編輯器暫存 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.log
+.vscode/
+.idea/
